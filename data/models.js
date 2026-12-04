@@ -1282,15 +1282,15 @@ window.MODELS = [
   "totalParamsB": 180,
   "activeParamsB": 6,
   "activeExpertFraction": 0.01953,
-  "expertParamsB": 174.6,
-  "denseParamsB": 5.4,
-  "engramParamsB": 0.0,
+  "expertParamsB": 124.94,
+  "denseParamsB": 3.86,
+  "engramParamsB": 51.2,
   "base": {
    "sizeGB": 360.02,
    "bits": {
     "dense": 16.0,
     "experts": 16.0,
-    "engram": 0.0
+    "engram": 16.0
    }
   },
   "kv": {
@@ -1308,8 +1308,8 @@ window.MODELS = [
     "accuracySource": "estimated",
     "bits": {
      "dense": 4.5,
-     "experts": 2.9,
-     "engram": 0.0
+     "experts": 2.27,
+     "engram": 4.5
     }
    },
    {
@@ -1320,8 +1320,8 @@ window.MODELS = [
     "accuracySource": "estimated",
     "bits": {
      "dense": 4.5,
-     "experts": 2.98,
-     "engram": 0.0
+     "experts": 2.37,
+     "engram": 4.5
     }
    },
    {
@@ -1332,8 +1332,8 @@ window.MODELS = [
     "accuracySource": "estimated",
     "bits": {
      "dense": 5.5,
-     "experts": 3.3,
-     "engram": 0.0
+     "experts": 2.84,
+     "engram": 4.5
     }
    },
    {
@@ -1344,8 +1344,8 @@ window.MODELS = [
     "accuracySource": "estimated",
     "bits": {
      "dense": 8.5,
-     "experts": 3.57,
-     "engram": 0.0
+     "experts": 3.25,
+     "engram": 4.5
     }
    },
    {
@@ -1356,8 +1356,8 @@ window.MODELS = [
     "accuracySource": "estimated",
     "bits": {
      "dense": 8.5,
-     "experts": 4.03,
-     "engram": 0.0
+     "experts": 3.89,
+     "engram": 4.5
     }
    },
    {
@@ -1368,8 +1368,8 @@ window.MODELS = [
     "accuracySource": "estimated",
     "bits": {
      "dense": 5.5,
-     "experts": 3.48,
-     "engram": 0.0
+     "experts": 3.08,
+     "engram": 4.5
     }
    },
    {
@@ -1380,8 +1380,8 @@ window.MODELS = [
     "accuracySource": "estimated",
     "bits": {
      "dense": 6.5,
-     "experts": 3.9,
-     "engram": 0.0
+     "experts": 3.68,
+     "engram": 4.5
     }
    },
    {
@@ -1392,8 +1392,8 @@ window.MODELS = [
     "accuracySource": "estimated",
     "bits": {
      "dense": 8.5,
-     "experts": 4.84,
-     "engram": 0.0
+     "experts": 5.02,
+     "engram": 4.5
     }
    },
    {
@@ -1404,8 +1404,8 @@ window.MODELS = [
     "accuracySource": "estimated",
     "bits": {
      "dense": 8.5,
-     "experts": 6.99,
-     "engram": 0.0
+     "experts": 6.39,
+     "engram": 8.5
     }
    },
    {
@@ -1416,8 +1416,8 @@ window.MODELS = [
     "accuracySource": "estimated",
     "bits": {
      "dense": 8.5,
-     "experts": 7.49,
-     "engram": 0.0
+     "experts": 7.09,
+     "engram": 8.5
     }
    },
    {
@@ -1428,8 +1428,8 @@ window.MODELS = [
     "accuracySource": "estimated",
     "bits": {
      "dense": 16.0,
-     "experts": 8.13,
-     "engram": 0.0
+     "experts": 8.07,
+     "engram": 8.5
     }
    }
   ],
@@ -1979,15 +1979,15 @@ window.MODELS = [
   "totalParamsB": 57,
   "activeParamsB": 3,
   "activeExpertFraction": 0.03125,
-  "expertParamsB": 55.29,
-  "denseParamsB": 1.71,
-  "engramParamsB": 0.0,
+  "expertParamsB": 34.6,
+  "denseParamsB": 1.92,
+  "engramParamsB": 20.48,
   "base": {
    "sizeGB": 113.68,
    "bits": {
     "dense": 16.0,
-    "experts": 15.95,
-    "engram": 0.0
+    "experts": 15.93,
+    "engram": 16.0
    }
   },
   "kv": {
@@ -2005,8 +2005,8 @@ window.MODELS = [
     "accuracySource": "estimated",
     "bits": {
      "dense": 4.5,
-     "experts": 2.94,
-     "engram": 0.0
+     "experts": 2.01,
+     "engram": 4.5
     }
    },
    {
@@ -2017,8 +2017,8 @@ window.MODELS = [
     "accuracySource": "estimated",
     "bits": {
      "dense": 4.5,
-     "experts": 3.09,
-     "engram": 0.0
+     "experts": 2.25,
+     "engram": 4.5
     }
    },
    {
@@ -2029,8 +2029,8 @@ window.MODELS = [
     "accuracySource": "estimated",
     "bits": {
      "dense": 5.5,
-     "experts": 3.22,
-     "engram": 0.0
+     "experts": 2.44,
+     "engram": 4.5
     }
    },
    {
@@ -2041,8 +2041,8 @@ window.MODELS = [
     "accuracySource": "estimated",
     "bits": {
      "dense": 5.5,
-     "experts": 3.84,
-     "engram": 0.0
+     "experts": 3.43,
+     "engram": 4.5
     }
    },
    {
@@ -2053,8 +2053,8 @@ window.MODELS = [
     "accuracySource": "estimated",
     "bits": {
      "dense": 8.5,
-     "experts": 3.89,
-     "engram": 0.0
+     "experts": 3.51,
+     "engram": 4.5
     }
    },
    {
@@ -2065,8 +2065,8 @@ window.MODELS = [
     "accuracySource": "estimated",
     "bits": {
      "dense": 6.5,
-     "experts": 4.27,
-     "engram": 0.0
+     "experts": 4.12,
+     "engram": 4.5
     }
    },
    {
@@ -2077,8 +2077,8 @@ window.MODELS = [
     "accuracySource": "estimated",
     "bits": {
      "dense": 8.5,
-     "experts": 4.37,
-     "engram": 0.0
+     "experts": 4.27,
+     "engram": 4.5
     }
    },
    {
@@ -2089,8 +2089,8 @@ window.MODELS = [
     "accuracySource": "estimated",
     "bits": {
      "dense": 8.5,
-     "experts": 4.98,
-     "engram": 0.0
+     "experts": 5.24,
+     "engram": 4.5
     }
    },
    {
@@ -2101,8 +2101,8 @@ window.MODELS = [
     "accuracySource": "estimated",
     "bits": {
      "dense": 8.5,
-     "experts": 5.99,
-     "engram": 0.0
+     "experts": 5.97,
+     "engram": 6.0
     }
    },
    {
@@ -2113,8 +2113,8 @@ window.MODELS = [
     "accuracySource": "estimated",
     "bits": {
      "dense": 8.5,
-     "experts": 7.29,
-     "engram": 0.0
+     "experts": 6.57,
+     "engram": 8.5
     }
    },
    {
@@ -2125,8 +2125,8 @@ window.MODELS = [
     "accuracySource": "estimated",
     "bits": {
      "dense": 16.0,
-     "experts": 8.19,
-     "engram": 0.0
+     "experts": 7.95,
+     "engram": 8.5
     }
    }
   ],
@@ -2152,15 +2152,15 @@ window.MODELS = [
   "totalParamsB": 220,
   "activeParamsB": 12,
   "activeExpertFraction": 0.03125,
-  "expertParamsB": 213.4,
-  "denseParamsB": 6.6,
-  "engramParamsB": 0.0,
+  "expertParamsB": 149.16,
+  "denseParamsB": 7.34,
+  "engramParamsB": 63.5,
   "base": {
    "sizeGB": 440.53,
    "bits": {
     "dense": 16.0,
     "experts": 16.0,
-    "engram": 0.0
+    "engram": 16.0
    }
   },
   "kv": {
@@ -2178,8 +2178,8 @@ window.MODELS = [
     "accuracySource": "estimated",
     "bits": {
      "dense": 4.5,
-     "experts": 2.52,
-     "engram": 0.0
+     "experts": 1.67,
+     "engram": 4.5
     }
    },
    {
@@ -2190,8 +2190,8 @@ window.MODELS = [
     "accuracySource": "estimated",
     "bits": {
      "dense": 4.5,
-     "experts": 2.67,
-     "engram": 0.0
+     "experts": 1.88,
+     "engram": 4.5
     }
    },
    {
@@ -2202,8 +2202,8 @@ window.MODELS = [
     "accuracySource": "estimated",
     "bits": {
      "dense": 5.5,
-     "experts": 2.9,
-     "engram": 0.0
+     "experts": 2.2,
+     "engram": 4.5
     }
    },
    {
@@ -2214,8 +2214,8 @@ window.MODELS = [
     "accuracySource": "estimated",
     "bits": {
      "dense": 5.5,
-     "experts": 3.42,
-     "engram": 0.0
+     "experts": 2.95,
+     "engram": 4.5
     }
    },
    {
@@ -2226,8 +2226,8 @@ window.MODELS = [
     "accuracySource": "estimated",
     "bits": {
      "dense": 8.5,
-     "experts": 3.57,
-     "engram": 0.0
+     "experts": 3.15,
+     "engram": 4.5
     }
    },
    {
@@ -2238,8 +2238,8 @@ window.MODELS = [
     "accuracySource": "estimated",
     "bits": {
      "dense": 6.5,
-     "experts": 3.96,
-     "engram": 0.0
+     "experts": 3.72,
+     "engram": 4.5
     }
    },
    {
@@ -2250,8 +2250,8 @@ window.MODELS = [
     "accuracySource": "estimated",
     "bits": {
      "dense": 8.5,
-     "experts": 4.35,
-     "engram": 0.0
+     "experts": 4.27,
+     "engram": 4.5
     }
    },
    {
@@ -2262,8 +2262,8 @@ window.MODELS = [
     "accuracySource": "estimated",
     "bits": {
      "dense": 8.5,
-     "experts": 5.06,
-     "engram": 0.0
+     "experts": 5.28,
+     "engram": 4.5
     }
    },
    {
@@ -2274,8 +2274,8 @@ window.MODELS = [
     "accuracySource": "estimated",
     "bits": {
      "dense": 8.5,
-     "experts": 5.97,
-     "engram": 0.0
+     "experts": 5.94,
+     "engram": 6.0
     }
    },
    {
@@ -2286,8 +2286,8 @@ window.MODELS = [
     "accuracySource": "estimated",
     "bits": {
      "dense": 8.5,
-     "experts": 7.4,
-     "engram": 0.0
+     "experts": 6.93,
+     "engram": 8.5
     }
    },
    {
@@ -2298,8 +2298,8 @@ window.MODELS = [
     "accuracySource": "estimated",
     "bits": {
      "dense": 16.0,
-     "experts": 8.23,
-     "engram": 0.0
+     "experts": 8.08,
+     "engram": 8.5
     }
    }
   ],

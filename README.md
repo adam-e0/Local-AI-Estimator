@@ -22,7 +22,7 @@ It combines:
 | **Context / Include KV**   | Adds the KV cache at the selected context, capped at each model's maximum context. |
 | **MoE experts on SSD**     | Streams the full expert table from SSD; only active experts stay resident.         |
 | **MoE experts in CPU RAM** | Keeps inactive experts in system RAM (split architecture).                         |
-| **Engram table on SSD**    | Keeps DeepSeek V4.1 Engram lookup tables on SSD.                                   |
+| **Engram table on SSD**    | Keeps Engram / per-layer n-gram tables on SSD (on by default).                     |
 
 Click any bar to pin its full breakdown below the graph. The pinned panel stays open so the Hugging Face link is clickable.
 
@@ -61,6 +61,7 @@ The effective bits are calibrated against the published weight files, so a base 
 - The site includes 58 model families and 449 quantizations (507 bars), including the local llama.cpp models from the home server. Models without a published AAI index carry a clearly marked `~` estimate.
 - Measured quant accuracy is top-1 token agreement or benchmark retention where the provider published it (including NVIDIA's NVFP4 evaluation). Entries without a published measurement use a conservative quant-class curve and are marked **estimated** in the tooltip.
 - KV-cache sizes are estimates for sizing, not runtime benchmarks. DeepSeek V4.1 reports 890 B/token with FP4 KV; the calculator uses the FP16-equivalent (~3.56 KB/token) because quantized KV is intentionally excluded.
+- Engram / per-layer n-gram tables are counted separately for DeepSeek V4.1 Flash 1017 (196.6B), Qwen3.8-Flash-Next (51.2B), Qwen4-35B-A3B (20.48B), and Tencent Hy4 Flash (63.5B). Per-quant table precision follows the bundled GGUF table (IQ4_NL / Q5_1 / Q8_0 / BF16).
 - NVIDIA's DeepSeek V4.1 Flash 1017 NVFP4 checkpoint (429 GB) is included only because its model card reports measured benchmark results; mean retention versus its MXFP4 source is 99.87% across six benchmarks.
 - Sizes are decimal GB (1 TB = 1000 GB), matching Hugging Face / GGUF file sizes.
 - This is an estimator. Real-world memory use also depends on runtime, batch size, vision tower, MTP heads, allocator overhead, and OS reservations.

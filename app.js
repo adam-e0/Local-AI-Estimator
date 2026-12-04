@@ -67,7 +67,7 @@
         includeCtx: false,
         moeSsd: false,
         moeRam: false,
-        engramSsd: false,
+        engramSsd: true,
         sortMode: "score",
     };
 
@@ -224,7 +224,9 @@
         el.ctxOn.checked = p.get("ctxOn") === "1";
         el.moeSsd.checked = p.get("moeSsd") === "1";
         el.moeRam.checked = p.get("moeRam") === "1";
-        el.engramSsd.checked = p.get("engramSsd") === "1";
+        el.engramSsd.checked = p.has("engramSsd")
+            ? p.get("engramSsd") === "1"
+            : true;
         el.sortMode.value = p.get("sort") || "score";
         if (state.arch === "split" && el.moeSsd.checked && el.moeRam.checked)
             el.moeRam.checked = false;
@@ -244,7 +246,7 @@
         if (state.ctxTokens > 0) p.set("ctx", String(state.ctxTokens));
         if (state.moeSsd) p.set("moeSsd", "1");
         if (state.moeRam) p.set("moeRam", "1");
-        if (state.engramSsd) p.set("engramSsd", "1");
+        if (!state.engramSsd) p.set("engramSsd", "0");
         if (state.sortMode !== "score") p.set("sort", state.sortMode);
         const qs = p.toString();
         try {
@@ -262,7 +264,11 @@
 
     function baseLabel(model) {
         if (model.expertParamsB > 0) {
-            if (model.engramParamsB > 0) return "FP8 + FP4 + Engram";
+            if (model.engramParamsB > 0) {
+                return model.base.bits.engram >= 12
+                    ? "BF16 + Engram"
+                    : "FP8 + FP4 + Engram";
+            }
             if (model.base.bits.experts >= 12) return "BF16";
             if (model.base.bits.experts <= 4.6) {
                 return model.base.bits.dense >= 12 ? "BF16 + FP4" : "FP8 + FP4";
@@ -1004,7 +1010,7 @@
         setCtxInput(DEFAULT_CTX);
         el.moeSsd.checked = false;
         el.moeRam.checked = false;
-        el.engramSsd.checked = false;
+        el.engramSsd.checked = true;
         applyArchitecture();
         onInput();
     }
