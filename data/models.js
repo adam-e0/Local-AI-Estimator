@@ -82,6 +82,83 @@ window.MODELS = [
   ]
  },
  {
+  "id": "amazon-ergo",
+  "name": "Amazon Ergo",
+  "company": "Amazon",
+  "color": "#FF9900",
+  "logo": "assets/logos/amazon.svg",
+  "hf": "https://huggingface.co/Amazon-FMR/Ergo",
+  "context": 1000000,
+  "totalParamsB": 1100,
+  "activeParamsB": 55,
+  "activeExpertFraction": 0.03125,
+  "expertParamsB": 1067.0,
+  "denseParamsB": 33.0,
+  "engramParamsB": 0.0,
+  "base": {
+   "sizeGB": 626.1,
+   "bits": {
+    "dense": 8.5,
+    "experts": 4.43,
+    "engram": 0.0
+   }
+  },
+  "kv": {
+   "fullBytesPerToken": 65536,
+   "slidingBytesPerToken": 196608,
+   "slidingWindow": 512,
+   "note": "GQA KV; global_attention_every_n_layers"
+  },
+  "quants": [
+   {
+    "token": "Q2_K",
+    "label": "Q2_K",
+    "sizeGB": 421.92,
+    "accuracy": 0.9,
+    "accuracySource": "estimated",
+    "bits": {
+     "dense": 5.5,
+     "experts": 2.99,
+     "engram": 0.0
+    }
+   },
+   {
+    "token": "Q3_K_M",
+    "label": "Q3_K_M",
+    "sizeGB": 553.9,
+    "accuracy": 0.95,
+    "accuracySource": "estimated",
+    "bits": {
+     "dense": 6.5,
+     "experts": 3.95,
+     "engram": 0.0
+    }
+   },
+   {
+    "token": "Q4_K_M",
+    "label": "Q4_K_M",
+    "sizeGB": 693.3,
+    "accuracy": 0.98,
+    "accuracySource": "estimated",
+    "bits": {
+     "dense": 8.5,
+     "experts": 4.94,
+     "engram": 0.0
+    }
+   }
+  ],
+  "variants": [
+   {
+    "name": "Amazon Ergo",
+    "score": 38.02,
+    "slug": "amazon-ergo",
+    "activeParamsB": 55,
+    "variantName": "Amazon Ergo",
+    "scoreEstimated": false
+   }
+  ]
+ },
+ {
   "id": "tencent-hy4",
   "name": "Tencent Hy4",
   "company": "Tencent",
@@ -476,6 +553,107 @@ window.MODELS = [
     "slug": "glm-5-3",
     "activeParamsB": 40,
     "variantName": "GLM-5.3 (Max)",
+    "scoreEstimated": false
+   }
+  ]
+ },
+ {
+  "id": "ernie-5.5-flash",
+  "name": "ERNIE 5.5 Flash",
+  "company": "Baidu",
+  "color": "#2436d8",
+  "logo": "assets/logos/baidu.svg",
+  "hf": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
+  "context": 1024000,
+  "totalParamsB": 280,
+  "activeParamsB": 14,
+  "activeExpertFraction": 0.01953,
+  "expertParamsB": 271.3,
+  "denseParamsB": 8.7,
+  "engramParamsB": 0.0,
+  "base": {
+   "sizeGB": 165.94,
+   "bits": {
+    "dense": 8.5,
+    "experts": 4.62,
+    "engram": 0.0
+   }
+  },
+  "kv": {
+   "fullBytesPerToken": 49536,
+   "slidingBytesPerToken": 0,
+   "slidingWindow": 0,
+   "note": "MLA KV"
+  },
+  "quants": [
+   {
+    "token": "IQ1_M",
+    "label": "ERNIE-5.5-Flash-Preview-IQ1_M",
+    "sizeGB": 72.97,
+    "accuracy": 0.83,
+    "accuracySource": "estimated",
+    "bits": {
+     "dense": 4.5,
+     "experts": 2.01,
+     "engram": 0.0
+    }
+   },
+   {
+    "token": "IQ2_XXS",
+    "label": "ERNIE-5.5-Flash-Preview-IQ2_XXS",
+    "sizeGB": 82.84,
+    "accuracy": 0.88,
+    "accuracySource": "estimated",
+    "bits": {
+     "dense": 5.5,
+     "experts": 2.27,
+     "engram": 0.0
+    }
+   },
+   {
+    "token": "Q2_K",
+    "label": "ERNIE-5.5-Flash-Preview-Q2_K",
+    "sizeGB": 108.21,
+    "accuracy": 0.9,
+    "accuracySource": "estimated",
+    "bits": {
+     "dense": 5.5,
+     "experts": 3.01,
+     "engram": 0.0
+    }
+   },
+   {
+    "token": "IQ3_XXS",
+    "label": "ERNIE-5.5-Flash-Preview-IQ3_XXS",
+    "sizeGB": 127.23,
+    "accuracy": 0.93,
+    "accuracySource": "estimated",
+    "bits": {
+     "dense": 8.5,
+     "experts": 3.48,
+     "engram": 0.0
+    }
+   },
+   {
+    "token": "Q3_K_M",
+    "label": "ERNIE-5.5-Flash-Preview-Q3_K_M",
+    "sizeGB": 138.51,
+    "accuracy": 0.95,
+    "accuracySource": "estimated",
+    "bits": {
+     "dense": 6.5,
+     "experts": 3.88,
+     "engram": 0.0
+    }
+   }
+  ],
+  "variants": [
+   {
+    "name": "ERNIE 5.5 Flash Preview",
+    "score": 31.29,
+    "slug": "ernie-5-5-flash",
+    "activeParamsB": 14,
+    "variantName": "ERNIE 5.5 Flash Preview",
     "scoreEstimated": false
    }
   ]
@@ -1786,6 +1964,352 @@ window.MODELS = [
     "slug": "muse-spark-open",
     "activeParamsB": 42,
     "variantName": "Muse Spark Open (Xhigh)",
+    "scoreEstimated": false
+   }
+  ]
+ },
+ {
+  "id": "qwen4-35b-a3b",
+  "name": "Qwen4 35B A3B",
+  "company": "Alibaba",
+  "color": "#ff7018",
+  "logo": "assets/logos/alibaba.svg",
+  "hf": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+  "context": 983616,
+  "totalParamsB": 57,
+  "activeParamsB": 3,
+  "activeExpertFraction": 0.03125,
+  "expertParamsB": 55.29,
+  "denseParamsB": 1.71,
+  "engramParamsB": 0.0,
+  "base": {
+   "sizeGB": 113.68,
+   "bits": {
+    "dense": 16.0,
+    "experts": 15.95,
+    "engram": 0.0
+   }
+  },
+  "kv": {
+   "fullBytesPerToken": 20480,
+   "slidingBytesPerToken": 0,
+   "slidingWindow": 0,
+   "note": "GQA KV"
+  },
+  "quants": [
+   {
+    "token": "IQ1_S",
+    "label": "UD-IQ1_S",
+    "sizeGB": 21.27,
+    "accuracy": 0.8,
+    "accuracySource": "estimated",
+    "bits": {
+     "dense": 4.5,
+     "experts": 2.94,
+     "engram": 0.0
+    }
+   },
+   {
+    "token": "IQ1_M",
+    "label": "UD-IQ1_M",
+    "sizeGB": 22.35,
+    "accuracy": 0.83,
+    "accuracySource": "estimated",
+    "bits": {
+     "dense": 4.5,
+     "experts": 3.09,
+     "engram": 0.0
+    }
+   },
+   {
+    "token": "IQ2_XXS",
+    "label": "UD-IQ2_XXS",
+    "sizeGB": 23.4,
+    "accuracy": 0.88,
+    "accuracySource": "estimated",
+    "bits": {
+     "dense": 5.5,
+     "experts": 3.22,
+     "engram": 0.0
+    }
+   },
+   {
+    "token": "Q2_K_XL",
+    "label": "UD-Q2_K_XL",
+    "sizeGB": 27.68,
+    "accuracy": 0.92,
+    "accuracySource": "estimated",
+    "bits": {
+     "dense": 5.5,
+     "experts": 3.84,
+     "engram": 0.0
+    }
+   },
+   {
+    "token": "IQ3_XXS",
+    "label": "UD-IQ3_XXS",
+    "sizeGB": 28.74,
+    "accuracy": 0.93,
+    "accuracySource": "estimated",
+    "bits": {
+     "dense": 8.5,
+     "experts": 3.89,
+     "engram": 0.0
+    }
+   },
+   {
+    "token": "Q3_K_XL",
+    "label": "UD-Q3_K_XL",
+    "sizeGB": 30.88,
+    "accuracy": 0.96,
+    "accuracySource": "estimated",
+    "bits": {
+     "dense": 6.5,
+     "experts": 4.27,
+     "engram": 0.0
+    }
+   },
+   {
+    "token": "IQ4_XS",
+    "label": "UD-IQ4_XS",
+    "sizeGB": 32.04,
+    "accuracy": 0.975,
+    "accuracySource": "estimated",
+    "bits": {
+     "dense": 8.5,
+     "experts": 4.37,
+     "engram": 0.0
+    }
+   },
+   {
+    "token": "Q4_K_XL",
+    "label": "UD-Q4_K_XL",
+    "sizeGB": 36.24,
+    "accuracy": 0.985,
+    "accuracySource": "estimated",
+    "bits": {
+     "dense": 8.5,
+     "experts": 4.98,
+     "engram": 0.0
+    }
+   },
+   {
+    "token": "Q5_K_XL",
+    "label": "UD-Q5_K_XL",
+    "sizeGB": 43.2,
+    "accuracy": 0.994,
+    "accuracySource": "estimated",
+    "bits": {
+     "dense": 8.5,
+     "experts": 5.99,
+     "engram": 0.0
+    }
+   },
+   {
+    "token": "Q6_K_XL",
+    "label": "UD-Q6_K_XL",
+    "sizeGB": 52.21,
+    "accuracy": 0.997,
+    "accuracySource": "estimated",
+    "bits": {
+     "dense": 8.5,
+     "experts": 7.29,
+     "engram": 0.0
+    }
+   },
+   {
+    "token": "Q8_0",
+    "label": "Q8_0",
+    "sizeGB": 59.99,
+    "accuracy": 0.999,
+    "accuracySource": "estimated",
+    "bits": {
+     "dense": 16.0,
+     "experts": 8.19,
+     "engram": 0.0
+    }
+   }
+  ],
+  "variants": [
+   {
+    "name": "Qwen4 35B A3B",
+    "score": 24.71,
+    "slug": "qwen4-35b-a3b",
+    "activeParamsB": 3,
+    "variantName": "Qwen4 35B A3B (Xhigh)",
+    "scoreEstimated": false
+   }
+  ]
+ },
+ {
+  "id": "tencent-hy4-flash",
+  "name": "Tencent Hy4 Flash",
+  "company": "Tencent",
+  "color": "#5CB9FF",
+  "logo": "assets/logos/tencent-hy.svg",
+  "hf": "https://huggingface.co/tencent/Hy4-flash",
+  "context": 1048576,
+  "totalParamsB": 220,
+  "activeParamsB": 12,
+  "activeExpertFraction": 0.03125,
+  "expertParamsB": 213.4,
+  "denseParamsB": 6.6,
+  "engramParamsB": 0.0,
+  "base": {
+   "sizeGB": 440.53,
+   "bits": {
+    "dense": 16.0,
+    "experts": 16.0,
+    "engram": 0.0
+   }
+  },
+  "kv": {
+   "fullBytesPerToken": 13824,
+   "slidingBytesPerToken": 34560,
+   "slidingWindow": 512,
+   "note": "MLA KV"
+  },
+  "quants": [
+   {
+    "token": "IQ1_S",
+    "label": "Hy4-flash-IQ1_S",
+    "sizeGB": 70.9,
+    "accuracy": 0.8,
+    "accuracySource": "estimated",
+    "bits": {
+     "dense": 4.5,
+     "experts": 2.52,
+     "engram": 0.0
+    }
+   },
+   {
+    "token": "IQ1_M",
+    "label": "Hy4-flash-IQ1_M",
+    "sizeGB": 74.99,
+    "accuracy": 0.83,
+    "accuracySource": "estimated",
+    "bits": {
+     "dense": 4.5,
+     "experts": 2.67,
+     "engram": 0.0
+    }
+   },
+   {
+    "token": "IQ2_XXS",
+    "label": "Hy4-flash-IQ2_XXS",
+    "sizeGB": 81.79,
+    "accuracy": 0.88,
+    "accuracySource": "estimated",
+    "bits": {
+     "dense": 5.5,
+     "experts": 2.9,
+     "engram": 0.0
+    }
+   },
+   {
+    "token": "Q2_K",
+    "label": "Hy4-flash-Q2_K",
+    "sizeGB": 95.79,
+    "accuracy": 0.9,
+    "accuracySource": "estimated",
+    "bits": {
+     "dense": 5.5,
+     "experts": 3.42,
+     "engram": 0.0
+    }
+   },
+   {
+    "token": "IQ3_XXS",
+    "label": "Hy4-flash-IQ3_XXS",
+    "sizeGB": 102.26,
+    "accuracy": 0.93,
+    "accuracySource": "estimated",
+    "bits": {
+     "dense": 8.5,
+     "experts": 3.57,
+     "engram": 0.0
+    }
+   },
+   {
+    "token": "Q3_K_M",
+    "label": "Hy4-flash-Q3_K_M",
+    "sizeGB": 111.04,
+    "accuracy": 0.95,
+    "accuracySource": "estimated",
+    "bits": {
+     "dense": 6.5,
+     "experts": 3.96,
+     "engram": 0.0
+    }
+   },
+   {
+    "token": "IQ4_XS",
+    "label": "Hy4-flash-IQ4_XS",
+    "sizeGB": 123.11,
+    "accuracy": 0.975,
+    "accuracySource": "estimated",
+    "bits": {
+     "dense": 8.5,
+     "experts": 4.35,
+     "engram": 0.0
+    }
+   },
+   {
+    "token": "Q4_K_M",
+    "label": "Hy4-flash-Q4_K_M",
+    "sizeGB": 141.9,
+    "accuracy": 0.98,
+    "accuracySource": "estimated",
+    "bits": {
+     "dense": 8.5,
+     "experts": 5.06,
+     "engram": 0.0
+    }
+   },
+   {
+    "token": "Q5_K_M",
+    "label": "Hy4-flash-Q5_K_M",
+    "sizeGB": 166.15,
+    "accuracy": 0.992,
+    "accuracySource": "estimated",
+    "bits": {
+     "dense": 8.5,
+     "experts": 5.97,
+     "engram": 0.0
+    }
+   },
+   {
+    "token": "Q6_K",
+    "label": "Hy4-flash-Q6_K",
+    "sizeGB": 204.47,
+    "accuracy": 0.996,
+    "accuracySource": "estimated",
+    "bits": {
+     "dense": 8.5,
+     "experts": 7.4,
+     "engram": 0.0
+    }
+   },
+   {
+    "token": "Q8_0",
+    "label": "Hy4-flash-Q8_0",
+    "sizeGB": 232.82,
+    "accuracy": 0.999,
+    "accuracySource": "estimated",
+    "bits": {
+     "dense": 16.0,
+     "experts": 8.23,
+     "engram": 0.0
+    }
+   }
+  ],
+  "variants": [
+   {
+    "name": "Tencent Hy4 Flash",
+    "score": 24.3,
+    "slug": "tencent-hy4-flash",
+    "activeParamsB": 12,
+    "variantName": "Tencent Hy4 Flash",
     "scoreEstimated": false
    }
   ]
@@ -3471,131 +3995,6 @@ window.MODELS = [
   ]
  },
  {
-  "id": "gemma-4-26b-a4b",
-  "name": "Gemma 4 26B A4B",
-  "company": "Google",
-  "color": "#34A853",
-  "logo": "assets/logos/google.svg",
-  "hf": "https://huggingface.co/google/gemma-4-26B-A4B-it",
-  "context": 262144,
-  "totalParamsB": 25.81,
-  "activeParamsB": 3.8,
-  "activeExpertFraction": 0.0625,
-  "expertParamsB": 23.47,
-  "denseParamsB": 2.33,
-  "engramParamsB": 0.0,
-  "base": {
-   "sizeGB": 51.61,
-   "bits": {
-    "dense": 16.0,
-    "experts": 16.0,
-    "engram": 0.0
-   }
-  },
-  "kv": {
-   "fullBytesPerToken": 40960,
-   "slidingBytesPerToken": 204800,
-   "slidingWindow": 1024,
-   "note": "GQA KV"
-  },
-  "quants": [
-   {
-    "token": "Q8_0",
-    "label": "gemma-4-26B-A4B-it-Q8_0",
-    "sizeGB": 26.86,
-    "accuracy": 0.999,
-    "accuracySource": "estimated",
-    "bits": {
-     "dense": 16.0,
-     "experts": 7.56,
-     "engram": 0.0
-    }
-   },
-   {
-    "token": "Q6_K",
-    "label": "gemma-4-26B-A4B-it-UD-Q6_K",
-    "sizeGB": 23.17,
-    "accuracy": 0.996,
-    "accuracySource": "estimated",
-    "bits": {
-     "dense": 8.5,
-     "experts": 7.05,
-     "engram": 0.0
-    }
-   },
-   {
-    "token": "Q4_K_XL",
-    "label": "gemma-4-26B-A4B-it-UD-Q4_K_XL",
-    "sizeGB": 17.01,
-    "accuracy": 0.985,
-    "accuracySource": "estimated",
-    "bits": {
-     "dense": 8.5,
-     "experts": 4.95,
-     "engram": 0.0
-    }
-   },
-   {
-    "token": "MXFP4",
-    "label": "gemma-4-26B-A4B-it-MXFP4_MOE",
-    "sizeGB": 16.55,
-    "accuracy": 0.995,
-    "accuracySource": "estimated",
-    "bits": {
-     "dense": 8.5,
-     "experts": 4.8,
-     "engram": 0.0
-    }
-   },
-   {
-    "token": "Q3_K_XL",
-    "label": "gemma-4-26B-A4B-it-UD-Q3_K_XL",
-    "sizeGB": 12.91,
-    "accuracy": 0.96,
-    "accuracySource": "estimated",
-    "bits": {
-     "dense": 6.5,
-     "experts": 3.75,
-     "engram": 0.0
-    }
-   },
-   {
-    "token": "Q2_K_XL",
-    "label": "gemma-4-26B-A4B-it-UD-Q2_K_XL",
-    "sizeGB": 10.55,
-    "accuracy": 0.92,
-    "accuracySource": "estimated",
-    "bits": {
-     "dense": 5.5,
-     "experts": 3.05,
-     "engram": 0.0
-    }
-   },
-   {
-    "token": "IQ2_XXS",
-    "label": "gemma-4-26B-A4B-it-UD-IQ2_XXS",
-    "sizeGB": 9.92,
-    "accuracy": 0.88,
-    "accuracySource": "estimated",
-    "bits": {
-     "dense": 5.5,
-     "experts": 2.84,
-     "engram": 0.0
-    }
-   }
-  ],
-  "variants": [
-   {
-    "name": "Gemma 4 26B A4B",
-    "score": 14.5,
-    "slug": "gemma-4-26b-a4b",
-    "activeParamsB": 3.8,
-    "variantName": "Gemma 4 26B A4B (Reasoning)",
-    "scoreEstimated": true
-   }
-  ]
- },
- {
   "id": "k2-horizon-32b",
   "name": "K2 Horizon 32B",
   "company": "Institute of Foundation Models",
@@ -4437,6 +4836,167 @@ window.MODELS = [
     "slug": "nvidia-nemotron-3-ultra-550b-a55b",
     "activeParamsB": 55,
     "variantName": "Nemotron 3 Ultra 550B A55B (Reasoning)",
+    "scoreEstimated": false
+   }
+  ]
+ },
+ {
+  "id": "minicpm5-15b-a2.5b",
+  "name": "MiniCPM5 15B A2.5B",
+  "company": "OpenBMB",
+  "color": "#3B62EC",
+  "logo": "assets/logos/openbmb.svg",
+  "hf": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+  "context": 524288,
+  "totalParamsB": 15,
+  "activeParamsB": 2.77,
+  "activeExpertFraction": 0.1,
+  "expertParamsB": 13.59,
+  "denseParamsB": 1.41,
+  "engramParamsB": 0.0,
+  "base": {
+   "sizeGB": 30.02,
+   "bits": {
+    "dense": 16.0,
+    "experts": 16.0,
+    "engram": 0.0
+   }
+  },
+  "kv": {
+   "fullBytesPerToken": 28672,
+   "slidingBytesPerToken": 0,
+   "slidingWindow": 0,
+   "note": "GQA KV"
+  },
+  "quants": [
+   {
+    "token": "IQ2_S",
+    "label": "MiniCPM5-15B-A2.5B-IQ2_S",
+    "sizeGB": 5.29,
+    "accuracy": 0.9,
+    "accuracySource": "estimated",
+    "bits": {
+     "dense": 5.5,
+     "experts": 2.54,
+     "engram": 0.0
+    }
+   },
+   {
+    "token": "IQ2_M",
+    "label": "MiniCPM5-15B-A2.5B-IQ2_M",
+    "sizeGB": 5.81,
+    "accuracy": 0.91,
+    "accuracySource": "estimated",
+    "bits": {
+     "dense": 5.5,
+     "experts": 2.85,
+     "engram": 0.0
+    }
+   },
+   {
+    "token": "Q2_K",
+    "label": "MiniCPM5-15B-A2.5B-Q2_K",
+    "sizeGB": 6.01,
+    "accuracy": 0.9,
+    "accuracySource": "estimated",
+    "bits": {
+     "dense": 5.5,
+     "experts": 2.97,
+     "engram": 0.0
+    }
+   },
+   {
+    "token": "IQ3_XXS",
+    "label": "MiniCPM5-15B-A2.5B-IQ3_XXS",
+    "sizeGB": 6.85,
+    "accuracy": 0.93,
+    "accuracySource": "estimated",
+    "bits": {
+     "dense": 8.5,
+     "experts": 3.15,
+     "engram": 0.0
+    }
+   },
+   {
+    "token": "Q3_K_M",
+    "label": "MiniCPM5-15B-A2.5B-Q3_K_M",
+    "sizeGB": 7.51,
+    "accuracy": 0.95,
+    "accuracySource": "estimated",
+    "bits": {
+     "dense": 6.5,
+     "experts": 3.75,
+     "engram": 0.0
+    }
+   },
+   {
+    "token": "IQ4_XS",
+    "label": "MiniCPM5-15B-A2.5B-IQ4_XS",
+    "sizeGB": 8.63,
+    "accuracy": 0.975,
+    "accuracySource": "estimated",
+    "bits": {
+     "dense": 8.5,
+     "experts": 4.2,
+     "engram": 0.0
+    }
+   },
+   {
+    "token": "Q4_K_M",
+    "label": "MiniCPM5-15B-A2.5B-Q4_K_M",
+    "sizeGB": 9.78,
+    "accuracy": 0.98,
+    "accuracySource": "estimated",
+    "bits": {
+     "dense": 8.5,
+     "experts": 4.87,
+     "engram": 0.0
+    }
+   },
+   {
+    "token": "Q5_K_M",
+    "label": "MiniCPM5-15B-A2.5B-Q5_K_M",
+    "sizeGB": 11.63,
+    "accuracy": 0.992,
+    "accuracySource": "estimated",
+    "bits": {
+     "dense": 8.5,
+     "experts": 5.97,
+     "engram": 0.0
+    }
+   },
+   {
+    "token": "Q6_K",
+    "label": "MiniCPM5-15B-A2.5B-Q6_K",
+    "sizeGB": 13.33,
+    "accuracy": 0.996,
+    "accuracySource": "estimated",
+    "bits": {
+     "dense": 8.5,
+     "experts": 6.97,
+     "engram": 0.0
+    }
+   },
+   {
+    "token": "Q8_0",
+    "label": "MiniCPM5-15B-A2.5B-Q8_0",
+    "sizeGB": 15.97,
+    "accuracy": 0.999,
+    "accuracySource": "estimated",
+    "bits": {
+     "dense": 16.0,
+     "experts": 7.74,
+     "engram": 0.0
+    }
+   }
+  ],
+  "variants": [
+   {
+    "name": "MiniCPM5-15B-A2.5B",
+    "score": 10.85,
+    "slug": "minicpm5-15b-a2-5b",
+    "activeParamsB": 2.77,
+    "variantName": "MiniCPM5-15B-A2.5B",
     "scoreEstimated": false
    }
   ]
@@ -6389,6 +6949,131 @@ window.MODELS = [
   ]
  },
  {
+  "id": "gemma-4-26b-a4b",
+  "name": "Gemma 4 26B A4B",
+  "company": "Google",
+  "color": "#34A853",
+  "logo": "assets/logos/google.svg",
+  "hf": "https://huggingface.co/google/gemma-4-26B-A4B-it",
+  "context": 256000,
+  "totalParamsB": 25.2,
+  "activeParamsB": 3.8,
+  "activeExpertFraction": 0.0625,
+  "expertParamsB": 22.83,
+  "denseParamsB": 2.37,
+  "engramParamsB": 0.0,
+  "base": {
+   "sizeGB": 51.61,
+   "bits": {
+    "dense": 16.0,
+    "experts": 16.0,
+    "engram": 0.0
+   }
+  },
+  "kv": {
+   "fullBytesPerToken": 40960,
+   "slidingBytesPerToken": 204800,
+   "slidingWindow": 1024,
+   "note": "GQA KV"
+  },
+  "quants": [
+   {
+    "token": "Q8_0",
+    "label": "gemma-4-26B-A4B-it-Q8_0",
+    "sizeGB": 26.86,
+    "accuracy": 0.999,
+    "accuracySource": "estimated",
+    "bits": {
+     "dense": 16.0,
+     "experts": 7.75,
+     "engram": 0.0
+    }
+   },
+   {
+    "token": "Q6_K",
+    "label": "gemma-4-26B-A4B-it-UD-Q6_K",
+    "sizeGB": 23.17,
+    "accuracy": 0.996,
+    "accuracySource": "estimated",
+    "bits": {
+     "dense": 8.5,
+     "experts": 7.24,
+     "engram": 0.0
+    }
+   },
+   {
+    "token": "Q4_K_XL",
+    "label": "gemma-4-26B-A4B-it-UD-Q4_K_XL",
+    "sizeGB": 17.01,
+    "accuracy": 0.985,
+    "accuracySource": "estimated",
+    "bits": {
+     "dense": 8.5,
+     "experts": 5.08,
+     "engram": 0.0
+    }
+   },
+   {
+    "token": "MXFP4",
+    "label": "gemma-4-26B-A4B-it-MXFP4_MOE",
+    "sizeGB": 16.55,
+    "accuracy": 0.995,
+    "accuracySource": "estimated",
+    "bits": {
+     "dense": 8.5,
+     "experts": 4.92,
+     "engram": 0.0
+    }
+   },
+   {
+    "token": "Q3_K_XL",
+    "label": "gemma-4-26B-A4B-it-UD-Q3_K_XL",
+    "sizeGB": 12.91,
+    "accuracy": 0.96,
+    "accuracySource": "estimated",
+    "bits": {
+     "dense": 6.5,
+     "experts": 3.85,
+     "engram": 0.0
+    }
+   },
+   {
+    "token": "Q2_K_XL",
+    "label": "gemma-4-26B-A4B-it-UD-Q2_K_XL",
+    "sizeGB": 10.55,
+    "accuracy": 0.92,
+    "accuracySource": "estimated",
+    "bits": {
+     "dense": 5.5,
+     "experts": 3.12,
+     "engram": 0.0
+    }
+   },
+   {
+    "token": "IQ2_XXS",
+    "label": "gemma-4-26B-A4B-it-UD-IQ2_XXS",
+    "sizeGB": 9.92,
+    "accuracy": 0.88,
+    "accuracySource": "estimated",
+    "bits": {
+     "dense": 5.5,
+     "experts": 2.91,
+     "engram": 0.0
+    }
+   }
+  ],
+  "variants": [
+   {
+    "name": "Gemma 4 26B A4B",
+    "score": 3.97,
+    "slug": "gemma-4-26b-a4b",
+    "activeParamsB": 3.8,
+    "variantName": "Gemma 4 26B A4B (Reasoning)",
+    "scoreEstimated": false
+   }
+  ]
+ },
+ {
   "id": "gpt-oss-120b",
   "name": "gpt-oss-120b",
   "company": "OpenAI",
@@ -7087,7 +7772,7 @@ window.MODELS = [
  }
 ];
 window.MODELS_META = {
- "generated": "2026-11-25",
+ "generated": "2026-12-03",
  "aaiSource": "https://artificialanalysis.ai/leaderboards/models",
  "note": "Base sizes are exact safetensors byte sums; quant sizes are GGUF or safetensors download sizes. Per-group effective bits are calibrated so the dynamic calculator reproduces those sizes. Bars marked ~ use estimated AAI scores."
 };
