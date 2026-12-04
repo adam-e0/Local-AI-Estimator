@@ -307,8 +307,8 @@ window.MODELS = [
     "accuracy": 0.949,
     "accuracySource": "measured",
     "bits": {
-     "dense": 8.5,
-     "experts": 3.25,
+     "dense": 6.5,
+     "experts": 3.31,
      "engram": 6.5
     }
    },
@@ -319,8 +319,8 @@ window.MODELS = [
     "accuracy": 0.964,
     "accuracySource": "measured",
     "bits": {
-     "dense": 8.5,
-     "experts": 3.68,
+     "dense": 6.5,
+     "experts": 3.74,
      "engram": 6.5
     }
    },
@@ -468,8 +468,8 @@ window.MODELS = [
     "accuracy": 0.842,
     "accuracySource": "measured",
     "bits": {
-     "dense": 8.5,
-     "experts": 2.82,
+     "dense": 6.5,
+     "experts": 2.88,
      "engram": 0.0
     }
    },
@@ -629,8 +629,8 @@ window.MODELS = [
     "accuracy": 0.93,
     "accuracySource": "estimated",
     "bits": {
-     "dense": 8.5,
-     "experts": 3.48,
+     "dense": 6.5,
+     "experts": 3.54,
      "engram": 0.0
     }
    },
@@ -730,8 +730,8 @@ window.MODELS = [
     "accuracy": 0.93,
     "accuracySource": "estimated",
     "bits": {
-     "dense": 8.5,
-     "experts": 2.87,
+     "dense": 6.5,
+     "experts": 2.94,
      "engram": 0.0
     }
    },
@@ -944,8 +944,8 @@ window.MODELS = [
     "accuracy": 0.93,
     "accuracySource": "estimated",
     "bits": {
-     "dense": 8.5,
-     "experts": 3.38,
+     "dense": 6.5,
+     "experts": 3.44,
      "engram": 0.0
     }
    },
@@ -1093,8 +1093,8 @@ window.MODELS = [
     "accuracy": 0.899,
     "accuracySource": "measured",
     "bits": {
-     "dense": 8.5,
-     "experts": 2.82,
+     "dense": 6.5,
+     "experts": 2.88,
      "engram": 0.0
     }
    },
@@ -1105,8 +1105,8 @@ window.MODELS = [
     "accuracy": 0.912,
     "accuracySource": "measured",
     "bits": {
-     "dense": 8.5,
-     "experts": 3.12,
+     "dense": 6.5,
+     "experts": 3.18,
      "engram": 0.0
     }
    },
@@ -1218,8 +1218,8 @@ window.MODELS = [
     "accuracy": 0.95,
     "accuracySource": "estimated",
     "bits": {
-     "dense": 8.5,
-     "experts": 3.28,
+     "dense": 6.5,
+     "experts": 3.42,
      "engram": 0.0
     }
    },
@@ -1343,8 +1343,8 @@ window.MODELS = [
     "accuracy": 0.93,
     "accuracySource": "estimated",
     "bits": {
-     "dense": 8.5,
-     "experts": 3.25,
+     "dense": 6.5,
+     "experts": 3.31,
      "engram": 4.5
     }
    },
@@ -1528,8 +1528,8 @@ window.MODELS = [
     "accuracy": 0.8163,
     "accuracySource": "measured",
     "bits": {
-     "dense": 8.5,
-     "experts": 2.84,
+     "dense": 6.5,
+     "experts": 2.9,
      "engram": 0.0
     }
    },
@@ -1766,8 +1766,8 @@ window.MODELS = [
     "accuracy": 0.962,
     "accuracySource": "measured",
     "bits": {
-     "dense": 8.5,
-     "experts": 3.06,
+     "dense": 6.5,
+     "experts": 3.13,
      "engram": 0.0
     }
    },
@@ -1927,8 +1927,8 @@ window.MODELS = [
     "accuracy": 0.93,
     "accuracySource": "estimated",
     "bits": {
-     "dense": 8.5,
-     "experts": 3.18,
+     "dense": 6.5,
+     "experts": 3.24,
      "engram": 0.0
     }
    },
@@ -2052,8 +2052,8 @@ window.MODELS = [
     "accuracy": 0.93,
     "accuracySource": "estimated",
     "bits": {
-     "dense": 8.5,
-     "experts": 3.51,
+     "dense": 6.5,
+     "experts": 3.62,
      "engram": 4.5
     }
    },
@@ -2225,8 +2225,8 @@ window.MODELS = [
     "accuracy": 0.93,
     "accuracySource": "estimated",
     "bits": {
-     "dense": 8.5,
-     "experts": 3.15,
+     "dense": 6.5,
+     "experts": 3.25,
      "engram": 4.5
     }
    },
@@ -2398,8 +2398,8 @@ window.MODELS = [
     "accuracy": 0.93,
     "accuracySource": "estimated",
     "bits": {
-     "dense": 8.5,
-     "experts": 3.44,
+     "dense": 6.5,
+     "experts": 3.5,
      "engram": 0.0
     }
    },
@@ -2556,7 +2556,7 @@ window.MODELS = [
   "id": "nanbeige4.3-33b",
   "name": "Nanbeige4.3-33B",
   "company": "Nanbeige",
-  "color": "#023c3e",
+  "color": "#14B8A6",
   "logo": "assets/logos/nanbeige.png",
   "hf": "https://huggingface.co/Nanbeige/Nanbeige4.3-33B",
   "context": 524288,
@@ -2761,8 +2761,8 @@ window.MODELS = [
     "accuracy": 0.93,
     "accuracySource": "estimated",
     "bits": {
-     "dense": 8.5,
-     "experts": 2.69,
+     "dense": 6.5,
+     "experts": 3.06,
      "engram": 0.0
     }
    },
@@ -3083,8 +3083,8 @@ window.MODELS = [
     "accuracy": 0.93,
     "accuracySource": "estimated",
     "bits": {
-     "dense": 8.5,
-     "experts": 3.21,
+     "dense": 6.5,
+     "experts": 3.27,
      "engram": 0.0
     }
    },
@@ -3426,7 +3426,7 @@ window.MODELS = [
   "id": "k2-horizon-375b",
   "name": "K2 Horizon 375B A23B",
   "company": "Institute of Foundation Models",
-  "color": "#1521a9",
+  "color": "#3B5BDB",
   "logo": "assets/logos/institute-of-foundation-models.svg",
   "hf": "https://huggingface.co/IFM/K2-Horizon-375B-A23B",
   "context": 524288,
@@ -3494,8 +3494,8 @@ window.MODELS = [
     "accuracy": 0.93,
     "accuracySource": "estimated",
     "bits": {
-     "dense": 8.5,
-     "experts": 3.3,
+     "dense": 6.5,
+     "experts": 3.36,
      "engram": 0.0
     }
    },
@@ -3575,7 +3575,7 @@ window.MODELS = [
   "id": "beam-1.0",
   "name": "Beam 1.0",
   "company": "Reflection",
-  "color": "#195428",
+  "color": "#2F9E44",
   "logo": "assets/logos/reflection.svg",
   "hf": "https://huggingface.co/reflection/Beam-1.0-501B-A23B",
   "context": 1048576,
@@ -3655,8 +3655,8 @@ window.MODELS = [
     "accuracy": 0.9613,
     "accuracySource": "measured",
     "bits": {
-     "dense": 8.5,
-     "experts": 2.98,
+     "dense": 6.5,
+     "experts": 3.04,
      "engram": 0.0
     }
    },
@@ -3929,8 +3929,8 @@ window.MODELS = [
     "accuracy": 0.93,
     "accuracySource": "estimated",
     "bits": {
-     "dense": 8.5,
-     "experts": 2.77,
+     "dense": 6.5,
+     "experts": 3.01,
      "engram": 0.0
     }
    },
@@ -3998,7 +3998,7 @@ window.MODELS = [
   "id": "k2-horizon-32b",
   "name": "K2 Horizon 32B",
   "company": "Institute of Foundation Models",
-  "color": "#1521a9",
+  "color": "#3B5BDB",
   "logo": "assets/logos/institute-of-foundation-models.svg",
   "hf": "https://huggingface.co/IFM/K2-Horizon-32B",
   "context": 524288,
@@ -4099,7 +4099,7 @@ window.MODELS = [
   "id": "k2-horizon-mova-36b-a4b",
   "name": "K2 Horizon MoVA 36B A4B",
   "company": "Institute of Foundation Models",
-  "color": "#1521a9",
+  "color": "#3B5BDB",
   "logo": "assets/logos/institute-of-foundation-models.svg",
   "hf": "https://huggingface.co/IFM/K2-Horizon-MoVA-36B-A4B",
   "context": 524288,
@@ -4280,8 +4280,8 @@ window.MODELS = [
     "accuracy": 0.9243,
     "accuracySource": "measured",
     "bits": {
-     "dense": 8.5,
-     "experts": 3.7,
+     "dense": 6.5,
+     "experts": 3.82,
      "engram": 0.0
     }
    },
@@ -4453,8 +4453,8 @@ window.MODELS = [
     "accuracy": 0.93,
     "accuracySource": "estimated",
     "bits": {
-     "dense": 8.5,
-     "experts": 2.77,
+     "dense": 6.5,
+     "experts": 2.84,
      "engram": 0.0
     }
    },
@@ -4465,8 +4465,8 @@ window.MODELS = [
     "accuracy": 0.945,
     "accuracySource": "estimated",
     "bits": {
-     "dense": 8.5,
-     "experts": 3.07,
+     "dense": 6.5,
+     "experts": 3.13,
      "engram": 0.0
     }
    },
@@ -4739,8 +4739,8 @@ window.MODELS = [
     "accuracy": 0.93,
     "accuracySource": "estimated",
     "bits": {
-     "dense": 8.5,
-     "experts": 2.92,
+     "dense": 6.5,
+     "experts": 3.04,
      "engram": 0.0
     }
    },
@@ -4751,8 +4751,8 @@ window.MODELS = [
     "accuracy": 0.945,
     "accuracySource": "estimated",
     "bits": {
-     "dense": 8.5,
-     "experts": 3.34,
+     "dense": 6.5,
+     "experts": 3.46,
      "engram": 0.0
     }
    },
@@ -4912,8 +4912,8 @@ window.MODELS = [
     "accuracy": 0.93,
     "accuracySource": "estimated",
     "bits": {
-     "dense": 8.5,
-     "experts": 3.15,
+     "dense": 6.5,
+     "experts": 3.36,
      "engram": 0.0
     }
    },
@@ -5005,7 +5005,7 @@ window.MODELS = [
   "id": "k2-horizon-7b",
   "name": "K2 Horizon 7B",
   "company": "Institute of Foundation Models",
-  "color": "#1521a9",
+  "color": "#3B5BDB",
   "logo": "assets/logos/institute-of-foundation-models.svg",
   "hf": "https://huggingface.co/IFM/K2-Horizon-7B",
   "context": 524288,
@@ -5159,7 +5159,7 @@ window.MODELS = [
   "id": "k2-horizon-3.7b",
   "name": "K2 Horizon 3.7B",
   "company": "Institute of Foundation Models",
-  "color": "#1521a9",
+  "color": "#3B5BDB",
   "logo": "assets/logos/institute-of-foundation-models.svg",
   "hf": "https://huggingface.co/IFM/K2-Horizon-3.7B",
   "context": 524288,
@@ -5578,8 +5578,8 @@ window.MODELS = [
     "accuracy": 0.93,
     "accuracySource": "estimated",
     "bits": {
-     "dense": 8.5,
-     "experts": 3.15,
+     "dense": 6.5,
+     "experts": 3.27,
      "engram": 0.0
     }
    },
@@ -5828,8 +5828,8 @@ window.MODELS = [
     "accuracy": 0.93,
     "accuracySource": "estimated",
     "bits": {
-     "dense": 8.5,
-     "experts": 4.75,
+     "dense": 6.5,
+     "experts": 4.9,
      "engram": 0.0
     }
    },
@@ -5909,7 +5909,7 @@ window.MODELS = [
   "id": "lfm2.5-24b-a2b",
   "name": "LFM2.5 24B A2B",
   "company": "Liquid AI",
-  "color": "#000000",
+  "color": "#7B3AED",
   "logo": "assets/logos/liquidai.svg",
   "hf": "https://huggingface.co/LiquidAI/LFM2.5-24B-A2B",
   "context": 131072,
@@ -6847,8 +6847,8 @@ window.MODELS = [
     "accuracy": 0.93,
     "accuracySource": "estimated",
     "bits": {
-     "dense": 8.5,
-     "experts": 2.7,
+     "dense": 6.5,
+     "experts": 2.77,
      "engram": 0.0
     }
    },
@@ -6859,8 +6859,8 @@ window.MODELS = [
     "accuracy": 0.945,
     "accuracySource": "estimated",
     "bits": {
-     "dense": 8.5,
-     "experts": 2.81,
+     "dense": 6.5,
+     "experts": 2.88,
      "engram": 0.0
     }
    },
@@ -7077,7 +7077,7 @@ window.MODELS = [
   "id": "gpt-oss-120b",
   "name": "gpt-oss-120b",
   "company": "OpenAI",
-  "color": "#1f1f1f",
+  "color": "#A3A3A3",
   "logo": "assets/logos/openai.svg",
   "hf": "https://huggingface.co/openai/gpt-oss-120b",
   "context": 131072,
@@ -7306,8 +7306,8 @@ window.MODELS = [
     "accuracy": 0.93,
     "accuracySource": "estimated",
     "bits": {
-     "dense": 8.5,
-     "experts": 2.9,
+     "dense": 6.5,
+     "experts": 2.98,
      "engram": 0.0
     }
    },
@@ -7318,8 +7318,8 @@ window.MODELS = [
     "accuracy": 0.945,
     "accuracySource": "estimated",
     "bits": {
-     "dense": 8.5,
-     "experts": 3.19,
+     "dense": 6.5,
+     "experts": 3.28,
      "engram": 0.0
     }
    },
@@ -7423,7 +7423,7 @@ window.MODELS = [
   "id": "k2-horizon-0.9b",
   "name": "K2 Horizon 0.9B",
   "company": "Institute of Foundation Models",
-  "color": "#1521a9",
+  "color": "#3B5BDB",
   "logo": "assets/logos/institute-of-foundation-models.svg",
   "hf": "https://huggingface.co/IFM/K2-Horizon-0.9B",
   "context": 131072,

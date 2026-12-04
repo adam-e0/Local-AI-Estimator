@@ -785,19 +785,6 @@ select:focus {
 .foot-sep {
     color: #394555;
 }
-.dot-key {
-    display: inline-block;
-    width: 7px;
-    height: 7px;
-    border-radius: 2px;
-    margin-right: 4px;
-}
-.dot-key.base {
-    background: #4d5a6b;
-}
-.dot-key.quant {
-    background: var(--accent);
-}
 
 .empty-state {
     margin: 8px 18px 16px;
@@ -1264,7 +1251,7 @@ select:focus {
 
     .chart-stage.has-detail {
         display: grid;
-        grid-template-columns: minmax(0, 1fr) clamp(300px, 0vw, 360px);
+        grid-template-columns: minmax(0, 1fr) clamp(300px, 26vw, 360px);
         align-items: stretch;
     }
     .chart-stage.has-detail .chart-wrap {

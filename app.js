@@ -93,9 +93,9 @@
         if (!Number.isFinite(tokens) || tokens <= 0) return "0";
         if (tokens >= 1e6) {
             const v = tokens / 1e6;
-            return `${Number.isInteger(v) ? v.toFixed(0) : v.toFixed(1)}M`;
+            return `${v.toFixed(1).replace(/\.0$/, "")}M`;
         }
-        if (tokens >= 1000) return `${Math.round(tokens / 1000)}K`;
+        if (tokens >= 1024) return `${Math.round(tokens / 1024)}K`;
         return String(Math.round(tokens));
     }
 
@@ -128,7 +128,8 @@
     /* ---------------- state / inputs ---------------- */
 
     function toGB(input, unitSel) {
-        return num(input.value) * (unitSel.value === "TB" ? TB : 1);
+        const v = num(input.value) * (unitSel.value === "TB" ? TB : 1);
+        return Math.max(0, v);
     }
 
     function readState() {
@@ -136,7 +137,10 @@
         state.unifiedGB = toGB(el.unifiedInput, el.unifiedUnit);
         state.ramGB = toGB(el.ramInput, el.ramUnit);
         state.vramGB = toGB(el.vramInput, el.vramUnit);
-        state.ssdGB = toGB(el.ssdInput, el.ssdUnit);
+        state.ssdGB =
+            el.ssdInput.value.trim() === ""
+                ? Infinity
+                : toGB(el.ssdInput, el.ssdUnit);
         state.ctxTokens = Math.max(
             0,
             Math.round(num(el.ctxInput.value) * num(el.ctxUnit.value)),
@@ -152,7 +156,7 @@
     function hasMemoryLimit() {
         return state.arch === "unified"
             ? state.unifiedGB > 0
-            : state.ramGB > 0 || state.vramGB > 0;
+            : state.vramGB > 0;
     }
 
     function applyArchitecture() {
@@ -218,6 +222,8 @@
         setGBInput(el.ramInput, el.ramUnit, num(p.get("ram")));
         setGBInput(el.vramInput, el.vramUnit, num(p.get("vram")));
         setGBInput(el.ssdInput, el.ssdUnit, num(p.get("ssd")));
+        if (p.get("ssd") !== null && num(p.get("ssd")) === 0)
+            el.ssdInput.value = "0";
 
         const ctx = num(p.get("ctx")) || DEFAULT_CTX;
         setCtxInput(ctx);
@@ -240,7 +246,7 @@
         if (ram > 0) p.set("ram", String(Number(ram.toFixed(2))));
         if (state.arch === "split" && state.vramGB > 0)
             p.set("vram", String(Number(state.vramGB.toFixed(2))));
-        if (state.ssdGB > 0)
+        if (el.ssdInput.value.trim() !== "" && Number.isFinite(state.ssdGB))
             p.set("ssd", String(Number(state.ssdGB.toFixed(2))));
         if (state.includeCtx) p.set("ctxOn", "1");
         if (state.ctxTokens > 0) p.set("ctx", String(state.ctxTokens));
@@ -385,8 +391,8 @@
             };
         }
 
-        let vram = size.dense + size.kv;
-        let ram = memEngram;
+        let vram = size.dense + size.kv + memEngram;
+        let ram = 0;
         if (size.experts > 0) {
             if (opts.moeSsd) {
                 vram += size.experts * frac;
@@ -395,12 +401,13 @@
             } else if (opts.moeRam) {
                 const active = size.experts * frac;
                 const inactive = size.experts - active;
-                const baseVram = size.dense + size.kv + active;
+                const baseVram = size.dense + size.kv + memEngram + active;
                 const spare = Math.max(0, state.vramGB - baseVram);
                 const inactiveOnGpu = Math.min(inactive, spare);
+                const spilled = inactive - inactiveOnGpu;
                 vram = baseVram + inactiveOnGpu;
-                ram += inactive - inactiveOnGpu;
-                usedMoeRam = true;
+                ram += spilled;
+                usedMoeRam = spilled > 1e-9;
             } else {
                 vram += size.experts;
             }
@@ -430,9 +437,6 @@
         if (!hasMemoryLimit()) {
             return { ...noOff, fit: true, labels: [], limited: false };
         }
-        if (noOff.fit) {
-            return { ...noOff, labels: [], limited: true };
-        }
         const opts =
             state.arch === "unified"
                 ? {
@@ -447,10 +451,13 @@
                   };
 
         if (!opts.moeSsd && !opts.moeRam && !opts.engramSsd) {
-            return { ...noOff, fit: false, labels: [], limited: true };
+            return { ...noOff, labels: [], limited: true };
         }
 
         const off = evalPath(model, size, opts);
+        if (!off.fit && noOff.fit) {
+            return { ...noOff, labels: [], limited: true };
+        }
         const labels = [];
         if (off.fit) {
             if (off.usedMoeSsd) labels.push({ type: "ssd", text: "MoE SSD" });
@@ -942,17 +949,22 @@
 
         if (!limited) {
             el.summary.innerHTML = `Showing all <strong>${totalBars}</strong> bars. Enter memory above to filter.`;
-            el.dataNote.textContent = "No memory configured";
+            el.dataNote.textContent =
+                state.arch === "split" && state.ramGB > 0 && state.vramGB === 0
+                    ? "Enter VRAM to filter"
+                    : "No memory configured";
             el.chartSubtitle.textContent = `All ${totalBars} bars · ${sortDescription()}.`;
         } else {
             const memText =
                 state.arch === "unified"
                     ? `${formatSize(state.unifiedGB)} unified`
-                    : `${formatSize(state.ramGB)} RAM · ${state.vramGB > 0 ? `${formatSize(state.vramGB)} VRAM` : "VRAM not set"}`;
+                    : `${state.ramGB > 0 ? `${formatSize(state.ramGB)} RAM · ` : ""}${formatSize(state.vramGB)} VRAM`;
             const ssdText =
-                state.ssdGB > 0
-                    ? ` · ${formatSize(state.ssdGB)} SSD`
-                    : " · no SSD";
+                state.ssdGB === Infinity
+                    ? " · SSD unlimited"
+                    : state.ssdGB > 0
+                      ? ` · ${formatSize(state.ssdGB)} SSD`
+                      : " · no SSD";
             el.summary.innerHTML = `<strong>${fitBars}</strong> of ${totalBars} bars fit in ${memText}${ssdText}.`;
             el.dataNote.textContent = `${memText}${ssdText}${state.includeCtx ? ` · context ${formatTokens(state.ctxTokens)}` : ""}`;
             el.chartSubtitle.textContent = `${fitBars} of ${totalBars} bars fit · ${sortDescription()}.`;
@@ -1011,6 +1023,8 @@
         el.moeSsd.checked = false;
         el.moeRam.checked = false;
         el.engramSsd.checked = true;
+        el.sortMode.value = "score";
+        state.sortMode = "score";
         applyArchitecture();
         onInput();
     }
@@ -1041,17 +1055,17 @@
     ]) {
         sel.addEventListener("change", onInput);
     }
-    for (const cb of [el.ctxOn, el.moeSsd, el.moeRam, el.engramSsd]) {
+    for (const cb of [el.ctxOn, el.engramSsd]) {
         cb.addEventListener("change", onInput);
     }
     el.moeSsd.addEventListener("change", () => {
         if (el.moeSsd.checked && state.arch === "split")
             el.moeRam.checked = false;
-        if (el.moeSsd.checked) onInput();
+        onInput();
     });
     el.moeRam.addEventListener("change", () => {
         if (el.moeRam.checked) el.moeSsd.checked = false;
-        if (el.moeRam.checked) onInput();
+        onInput();
     });
     el.resetBtn.addEventListener("click", reset);
 

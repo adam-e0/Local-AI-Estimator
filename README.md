@@ -14,17 +14,17 @@ It combines:
 
 ## What the controls do
 
-| Control                    | Meaning                                                                            |
-| -------------------------- | ---------------------------------------------------------------------------------- |
-| **Unified memory**         | One shared pool (Apple Silicon, Strix Halo, Grace Blackwell, …).                   |
-| **CPU RAM + VRAM**         | A discrete GPU. CPU RAM is only used when MoE CPU offload is enabled.              |
-| **SSD**                    | Capacity available for MoE expert streaming and/or Engram tables.                  |
-| **Context / Include KV**   | Adds the KV cache at the selected context, capped at each model's maximum context. |
-| **MoE experts on SSD**     | Streams the full expert table from SSD; only active experts stay resident.         |
-| **MoE experts in CPU RAM** | Keeps inactive experts in system RAM (split architecture).                         |
-| **Engram table on SSD**    | Keeps Engram / per-layer n-gram tables on SSD (on by default).                     |
+| Control                    | Meaning                                                                                      |
+| -------------------------- | -------------------------------------------------------------------------------------------- |
+| **Unified memory**         | One shared pool (Apple Silicon, Strix Halo, Grace Blackwell, …).                             |
+| **CPU RAM + VRAM**         | A discrete GPU. CPU RAM is only used when MoE CPU offload is enabled.                        |
+| **SSD**                    | Capacity available for MoE expert streaming and/or Engram tables. Leave blank for unlimited. |
+| **Context / Include KV**   | Adds the KV cache at the selected context, capped at each model's maximum context.           |
+| **MoE experts on SSD**     | Streams the full expert table from SSD; only active experts stay resident.                   |
+| **MoE experts in CPU RAM** | Keeps inactive experts in system RAM (split architecture).                                   |
+| **Engram table on SSD**    | Keeps Engram / per-layer n-gram tables on SSD (on by default).                               |
 
-Click any bar to pin its full breakdown below the graph. The pinned panel stays open so the Hugging Face link is clickable.
+Click any bar to pin its full breakdown to the right of the graph. The pinned panel stays open so the Hugging Face link is clickable.
 
 Everything is stored in URL parameters, so a [configured view](https://adam-e0.github.io/Local-AI-Estimator/?arch=split&ram=128&vram=24&ssd=2000&moeRam=1&engramSsd=1&ctxOn=1&ctx=32768) can be bookmarked:
 
