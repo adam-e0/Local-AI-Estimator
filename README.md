@@ -58,7 +58,7 @@ The effective bits are calibrated against the published weight files, so a base 
 
 ## Notes and limitations
 
-- The site includes 64 model families and 494 quantizations (558 bars), including the local llama.cpp models from the home server. Models without a published AAI index carry a clearly marked `~` estimate.
+- The site includes 65 model families and 515 quantizations (580 bars), including the local llama.cpp models from the home server. Models without a published AAI index carry a clearly marked `~` estimate.
 - Measured quant accuracy is top-1 token agreement or benchmark retention where the provider published it (including NVIDIA's NVFP4 evaluation). Entries without a published measurement use a conservative quant-class curve and are marked **estimated** in the tooltip.
 - KV-cache sizes are estimates for sizing, not runtime benchmarks. DeepSeek V4.1 reports 890 B/token with FP4 KV; the calculator uses the FP16-equivalent (~3.56 KB/token) because quantized KV is intentionally excluded.
 - Engram / per-layer n-gram tables are counted separately for DeepSeek V4.1 Flash 1017 and 1214 (196.6B each), Qwen3.8-Flash-Next (51.2B), Qwen4-35B-A3B (20.48B), and Tencent Hy4 Flash (63.5B). Per-quant table precision follows the bundled GGUF table (IQ4_NL / Q5_1 / Q8_0 / BF16).
